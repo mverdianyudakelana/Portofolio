@@ -1,0 +1,3 @@
+CV PLACEHOLDER
+
+Upload the actual CV PDF through Verdian Portfolio Admin in the cv/ folder, then update the CV URL in the profiles table or website settings.

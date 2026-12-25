@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mverdianyudakelana.github.io/verdian-portfolio/sitemap.xml
